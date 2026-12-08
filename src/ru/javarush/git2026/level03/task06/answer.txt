@@ -1,0 +1,2 @@
+Где окажется терминал после cd ..?
+Ответ: /c/Users/student/projects/guess-number
